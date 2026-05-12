@@ -1,0 +1,28 @@
+F1_PEAK_TO_PEAK_ACC_X <= 0.749 : parado
+F1_PEAK_TO_PEAK_ACC_X > 0.749 : parado
+
+Number of Leaves: 1
+Size of the tree: 1
+
+Classes:
+=> parado
+
+Features:
+=> F1_PEAK_TO_PEAK_ACC_X
+
+=============== Complete trainging data statistics ===============
+
+Confusion Matrix:
+       parado	  <- classified as
+parado 13	
+
+Total Number of Instances: 13
+Correctly Classified Instances: 13
+Incorrectly Classified Instances: 0
+
+Accuracy:       100.00 %
+Cohen's kappa:  100.00 %
+
+Report: precision	recall	support
+parado 1.00	1.00	13
+avg/total 1.00	1.00	13

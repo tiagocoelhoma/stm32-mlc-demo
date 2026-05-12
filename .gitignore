@@ -1,0 +1,24 @@
+# STM32CubeIDE
+Debug/
+Release/
+.settings/
+.metadata/
+
+# Keil / IAR
+EWARM/Debug/
+EWARM/settings/
+MDK-ARM/RTE/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.tmp
+
+# binaries
+*.o
+*.d
+*.elf
+*.bin
+*.map
+*.list
+
+# python
+__pycache__/
+*.pyc

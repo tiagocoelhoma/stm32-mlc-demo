@@ -1,0 +1,34 @@
+F1_MEAN_ACC_V2 <= 1.033200 : parado (40)
+F1_MEAN_ACC_V2 > 1.033200
+|   F1_MEAN_ACC_V2 <= 1.323730 : circular (28)
+|   F1_MEAN_ACC_V2 > 1.323730 : agitar (28)
+
+Number of Leaves: 3
+Size of the tree: 5
+
+Classes:
+=> agitar, circular, parado
+
+Features:
+=> F1_MEAN_ACC_V2, F2_PEAK_TO_PEAK_ACC_V2
+
+=============== Complete trainging data statistics ===============
+
+Confusion Matrix:
+         agitar	circular	parado	  <- classified as
+agitar   28	0	0	
+circular 0	28	0	
+parado   0	0	40	
+
+Total Number of Instances: 96
+Correctly Classified Instances: 96
+Incorrectly Classified Instances: 0
+
+Accuracy:       100.00 %
+Cohen's kappa:  100.00 %
+
+Report:  precision	recall	support
+agitar   1.00	1.00	28
+circular 1.00	1.00	28
+parado   1.00	1.00	40
+avg/total 1.00	1.00	96

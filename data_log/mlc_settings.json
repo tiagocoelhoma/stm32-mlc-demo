@@ -1,0 +1,124 @@
+{
+    "accelerometer_fs": "4 g",
+    "accelerometer_odr": "30 Hz",
+    "config_output_filename": "C:/Users/tiago/Documents/Tiago/00.UFMG/Projetos/TinyML/MEMS_studio-Workshop/ModuleFirmware/data_log/mlc.json",
+    "datalogs": [
+        {
+            "filename": "Processed_Log_26_05_11_16_09_17_agitar_01.csv",
+            "label": "agitar"
+        },
+        {
+            "filename": "Processed_Log_26_05_11_16_09_17_circular_01.csv",
+            "label": "circular"
+        },
+        {
+            "filename": "Processed_Log_26_05_11_16_09_17_parado_01.csv",
+            "label": "parado"
+        },
+        {
+            "filename": "Processed_Log_26_05_11_16_09_17_parado_02.csv",
+            "label": "parado"
+        },
+        {
+            "filename": "Processed_Log_26_05_11_16_09_17_parado_03.csv",
+            "label": "parado"
+        }
+    ],
+    "decision_tree_count": "1",
+    "dectrees": [
+        {
+            "filename": "ST_decision_tree_20260512_091408_379.txt",
+            "max_depth": 2047,
+            "metaclassifier": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "min_samples_leaf": 1,
+            "results": [
+                {
+                    "label": "agitar",
+                    "value": 0
+                },
+                {
+                    "label": "circular",
+                    "value": 4
+                },
+                {
+                    "label": "parado",
+                    "value": 8
+                }
+            ],
+            "test_train_split": 1
+        }
+    ],
+    "features": [
+        {
+            "feature_name": "MINIMUM",
+            "input": "Acc_V",
+            "signed": false
+        },
+        {
+            "feature_name": "MEAN",
+            "input": "Acc_V",
+            "signed": false
+        },
+        {
+            "feature_name": "ENERGY",
+            "input": "Acc_V",
+            "signed": false
+        },
+        {
+            "feature_name": "PEAK_TO_PEAK",
+            "input": "Acc_Z",
+            "signed": true
+        },
+        {
+            "feature_name": "MAXIMUM",
+            "input": "Acc_X",
+            "signed": true
+        },
+        {
+            "feature_name": "VARIANCE",
+            "input": "Acc_Z",
+            "signed": true
+        },
+        {
+            "feature_name": "MAXIMUM",
+            "input": "Acc_Z",
+            "signed": true
+        },
+        {
+            "feature_name": "VARIANCE",
+            "input": "Acc_Y",
+            "signed": true
+        },
+        {
+            "feature_name": "PEAK_TO_PEAK",
+            "input": "Acc_X",
+            "signed": true
+        },
+        {
+            "feature_name": "PEAK_TO_PEAK",
+            "input": "Acc_Y",
+            "signed": true
+        }
+    ],
+    "features_output_filename": "C:/Users/tiago/Documents/Tiago/00.UFMG/Projetos/TinyML/MEMS_studio-Workshop/ModuleFirmware/data_log/features.arff",
+    "filters": [
+    ],
+    "input_type": "accelerometer_only",
+    "json_format": {
+        "type": "mlc_settings",
+        "version": "1.0"
+    },
+    "max_dectrees": 4,
+    "max_results_per_dt": 16,
+    "mlc_odr": "30 Hz",
+    "name": "LSM6DSV16X",
+    "subgroups_per_dt": 4,
+    "thresh_accu_to_take_default": 0.05,
+    "thresh_n_percentage_default": 0.05,
+    "window_length": "62"
+}
