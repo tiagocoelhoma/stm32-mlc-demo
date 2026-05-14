@@ -12,8 +12,8 @@
   ******************************************************************************
   */
 
-#ifndef MLC_8_H
-#define MLC_8_H
+#ifndef MLC_H
+#define MLC_H
 
 #ifdef __cplusplus
 extern "C" {
@@ -21,7 +21,7 @@ extern "C" {
 
 #include <stdint.h>
 
-#define MLC_8_SENSORS_NUM 1
+#define MLC_SENSORS_NUM 1
 
 #ifndef MEMS_CONF_SHARED_TYPES
 #define MEMS_CONF_SHARED_TYPES
@@ -135,30 +135,30 @@ struct mems_conf_mlc_identifier_list {
 
 #endif /* MEMS_CONF_METADATA_SHARED_TYPES */
 
-static const char *const mlc_8_format_version = "2.0";
+static const char *const mlc_format_version = "2.0";
 
-static const char *const mlc_8_description = "Generated sensor configuration for MLC core";
+static const char *const mlc_description = "Generated sensor configuration for MLC core";
 
-static const struct mems_conf_application mlc_8_application = {
+static const struct mems_conf_application mlc_application = {
     .name = "MLC Tool",
     .version = "2.4.4"
 };
 
-static const char *const mlc_8_date = "2026-05-12 09:14:17";
+static const char *const mlc_date = "2026-05-14 11:49:50";
 
 /* Sensor names */
 
-static const char *const mlc_8_names_0[] = {
+static const char *const mlc_names_0[] = {
     "LSM6DSV16X"
 };
 
-static const struct mems_conf_name_list mlc_8_name_lists[MLC_8_SENSORS_NUM] = {
-    { .list = mlc_8_names_0, .len = (uint16_t)MEMS_CONF_ARRAY_LEN(mlc_8_names_0) }
+static const struct mems_conf_name_list mlc_name_lists[MLC_SENSORS_NUM] = {
+    { .list = mlc_names_0, .len = (uint16_t)MEMS_CONF_ARRAY_LEN(mlc_names_0) }
 };
 
 /* Configurations */
 
-static const struct mems_conf_op mlc_8_conf_0[] = {
+static const struct mems_conf_op mlc_conf_0[] = {
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x10, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x11, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x01, .data = 0x80 },
@@ -177,88 +177,48 @@ static const struct mems_conf_op mlc_8_conf_0[] = {
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x02, .data = 0x11 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x08, .data = 0xEA },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x98 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x70 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x03 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xA2 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x84 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x03 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x01 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x0A },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x14 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x02, .data = 0x11 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x08, .data = 0xF2 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x3E },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x3C },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x02, .data = 0x11 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x08, .data = 0xFA },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x5C },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x03 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xB6 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x8A },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x03 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xC2 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x96 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x03 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x02, .data = 0x31 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x08, .data = 0x5C },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x3F },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x10 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x90 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xFC },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x7C },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x90 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x02 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x90 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x14 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x03 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x0C },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xFC },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x7C },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x11 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x04 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x14 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xFC },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x7C },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x01 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x0C },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x14 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x11 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x0C },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xFC },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x7C },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x01 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x08 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x03 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x04 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xFC },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x7C },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x03 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x08 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xFC },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x7C },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x1F },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x02, .data = 0x31 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x08, .data = 0xB6 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x08, .data = 0x8A },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x00 },
@@ -274,15 +234,15 @@ static const struct mems_conf_op mlc_8_conf_0[] = {
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x01, .data = 0x80 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x17, .data = 0x40 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x02, .data = 0x31 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x08, .data = 0xC2 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x03 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x54 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x18 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xC2 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x82 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x08, .data = 0x96 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xBD },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x3C },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x04 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xE1 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x10 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xC0 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x9C },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x42 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0x84 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x09, .data = 0xE2 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x01, .data = 0x80 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x17, .data = 0x00 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x04, .data = 0x00 },
@@ -292,28 +252,28 @@ static const struct mems_conf_op mlc_8_conf_0[] = {
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x5E, .data = 0x02 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x01, .data = 0x80 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x0D, .data = 0x01 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x60, .data = 0x15 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x60, .data = 0x25 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x45, .data = 0x02 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x01, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x10, .data = 0x04 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x11, .data = 0x00 },
-    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x15, .data = 0x00 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x10, .data = 0x05 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x11, .data = 0x05 },
+    { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x15, .data = 0x02 },
     { .type = MEMS_CONF_OP_TYPE_WRITE, .address = 0x17, .data = 0x01 }
 };
 
-static const struct mems_conf_op_list mlc_8_confs[MLC_8_SENSORS_NUM] = {
-    { .list = mlc_8_conf_0, .len = (uint32_t)MEMS_CONF_ARRAY_LEN(mlc_8_conf_0) }
+static const struct mems_conf_op_list mlc_confs[MLC_SENSORS_NUM] = {
+    { .list = mlc_conf_0, .len = (uint32_t)MEMS_CONF_ARRAY_LEN(mlc_conf_0) }
 };
 
 /* Outputs */
 
-static const struct mems_conf_result mlc_8_results_0_0[] = {
-    { .code = 0x00, .label = "agitar" },
+static const struct mems_conf_result mlc_results_0_0[] = {
+    { .code = 0x00, .label = "parado" },
     { .code = 0x04, .label = "circular" },
-    { .code = 0x08, .label = "parado" }
+    { .code = 0x08, .label = "agitando" }
 };
 
-static const struct mems_conf_output mlc_8_outputs_0[] = {
+static const struct mems_conf_output mlc_outputs_0[] = {
     {
         .name = "Categorical output",
         .core = MEMS_CONF_OUTPUT_CORE_MLC,
@@ -321,36 +281,29 @@ static const struct mems_conf_output mlc_8_outputs_0[] = {
         .len = 1,
         .reg_addr = 0x70,
         .reg_name = "MLC1_SRC",
-        .num_results = (uint8_t)MEMS_CONF_ARRAY_LEN(mlc_8_results_0_0),
-        .results = mlc_8_results_0_0
+        .num_results = (uint8_t)MEMS_CONF_ARRAY_LEN(mlc_results_0_0),
+        .results = mlc_results_0_0
     }
 };
 
-static const struct mems_conf_output_list mlc_8_output_lists[MLC_8_SENSORS_NUM] = {
-    { .list = mlc_8_outputs_0, .len = (uint16_t)MEMS_CONF_ARRAY_LEN(mlc_8_outputs_0) }
+static const struct mems_conf_output_list mlc_output_lists[MLC_SENSORS_NUM] = {
+    { .list = mlc_outputs_0, .len = (uint16_t)MEMS_CONF_ARRAY_LEN(mlc_outputs_0) }
 };
 
 /* MLC identifiers */
 
-static const struct mems_conf_mlc_identifier mlc_8_mlc_identifiers_0[] = {
-    { .fifo_tag = 0x1C, .id = 0x03A2, .label = "F1_ABS_MINIMUM_ACC_V" },
-    { .fifo_tag = 0x1C, .id = 0x03A4, .label = "F2_ABS_MEAN_ACC_V" },
-    { .fifo_tag = 0x1C, .id = 0x03A6, .label = "F3_ABS_ENERGY_ACC_V" },
-    { .fifo_tag = 0x1C, .id = 0x03A8, .label = "F4_PEAK_TO_PEAK_ACC_Z" },
-    { .fifo_tag = 0x1C, .id = 0x03AA, .label = "F5_MAXIMUM_ACC_X" },
-    { .fifo_tag = 0x1C, .id = 0x03AC, .label = "F6_VARIANCE_ACC_Z" },
-    { .fifo_tag = 0x1C, .id = 0x03AE, .label = "F7_MAXIMUM_ACC_Z" },
-    { .fifo_tag = 0x1C, .id = 0x03B0, .label = "F8_VARIANCE_ACC_Y" },
-    { .fifo_tag = 0x1C, .id = 0x03B2, .label = "F9_PEAK_TO_PEAK_ACC_X" },
-    { .fifo_tag = 0x1C, .id = 0x03B4, .label = "F10_PEAK_TO_PEAK_ACC_Y" }
+static const struct mems_conf_mlc_identifier mlc_mlc_identifiers_0[] = {
+    { .fifo_tag = 0x1C, .id = 0x0384, .label = "F1_MEAN_ACC_V2" },
+    { .fifo_tag = 0x1C, .id = 0x0386, .label = "F2_PEAK_TO_PEAK_ACC_V2" },
+    { .fifo_tag = 0x1C, .id = 0x0388, .label = "F3_VARIANCE_ACC_V2" }
 };
 
-static const struct mems_conf_mlc_identifier_list mlc_8_mlc_identifier_lists[MLC_8_SENSORS_NUM] = {
-    { .list = mlc_8_mlc_identifiers_0, .len = (uint16_t)MEMS_CONF_ARRAY_LEN(mlc_8_mlc_identifiers_0) }
+static const struct mems_conf_mlc_identifier_list mlc_mlc_identifier_lists[MLC_SENSORS_NUM] = {
+    { .list = mlc_mlc_identifiers_0, .len = (uint16_t)MEMS_CONF_ARRAY_LEN(mlc_mlc_identifiers_0) }
 };
 
 #ifdef __cplusplus
 }
 #endif
 
-#endif /* MLC_8_H */
+#endif /* MLC_H */

@@ -30,7 +30,7 @@ extern "C" {
 #include "stm32f4xx_nucleo.h"
 #include "math.h"
 
-#include "mlc_8.h"
+#include "mlc.h"
 
 /* Private typedef -----------------------------------------------------------*/
 typedef struct displayFloatToInt_s
@@ -68,9 +68,10 @@ static const char *MLC_Label(uint8_t value)
 {
   switch (value)
   {
-    case 0x00: return "agitar";
+  	case 0x00: return "parado";
     case 0x04: return "circular";
-    case 0x08: return "parado";
+    case 0x08: return "agitar";
+    case 0x0C: return "help";
     default:   return "desconhecido";
   }
 }
@@ -79,13 +80,13 @@ static void LSM6DSV16X_MLC_DebugFile(void)
 {
   //printf("Carregando MLC DEBUG...\r\n");
 
-  for (uint32_t i = 0; i < mlc_8_confs[0].len; i++)
+  for (uint32_t i = 0; i < mlc_confs[0].len; i++)
   {
-    if (mlc_8_confs[0].list[i].type == MEMS_CONF_OP_TYPE_WRITE)
+    if (mlc_confs[0].list[i].type == MEMS_CONF_OP_TYPE_WRITE)
     {
       //printf("WRITE reg 0x%02X = 0x%02X\r\n", mlc_8_confs[0].list[i].address,    mlc_8_confs[0].list[i].data);
-    	uint8_t reg = mlc_8_confs[0].list[i].address;
-    	uint8_t val = mlc_8_confs[0].list[i].data;
+    	uint8_t reg = mlc_confs[0].list[i].address;
+    	uint8_t val = mlc_confs[0].list[i].data;
 
     	BSP_I2C1_WriteReg(LSM6DSV16X_I2C_ADD_H,
     	                  reg,
@@ -94,10 +95,10 @@ static void LSM6DSV16X_MLC_DebugFile(void)
 
     	//printf("WRITE reg 0x%02X = 0x%02X\r\n", reg, val);
     }
-    else if (mlc_8_confs[0].list[i].type == MEMS_CONF_OP_TYPE_DELAY)
+    else if (mlc_confs[0].list[i].type == MEMS_CONF_OP_TYPE_DELAY)
     {
       //printf("DELAY %lu ms\r\n", mlc_8_confs[0].list[i].data);
-      HAL_Delay(mlc_8_confs[0].list[i].data);
+      HAL_Delay(mlc_confs[0].list[i].data);
     }
   }
 
@@ -360,7 +361,7 @@ void MX_IKS4A1_DataLogTerminal_Process(void)
   }*/
   LSM6DSV16X_MLC_Process();
   LSM6DSV16X_MLC_Read();     // lê sempre
-  HAL_Delay(1000);
+  HAL_Delay(500);
 }
 
 /**
